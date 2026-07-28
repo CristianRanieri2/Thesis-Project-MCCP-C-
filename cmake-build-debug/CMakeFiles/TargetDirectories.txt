@@ -1,0 +1,3 @@
+C:/Users/174907/CLionProjects/Progetto-Tesi-Magistrale/cmake-build-debug/CMakeFiles/Progetto_Tesi_Magistrale.dir
+C:/Users/174907/CLionProjects/Progetto-Tesi-Magistrale/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/174907/CLionProjects/Progetto-Tesi-Magistrale/cmake-build-debug/CMakeFiles/rebuild_cache.dir
